@@ -21,5 +21,5 @@ such as:  f(x)= div(plus(4.7*x^4+4.6,0.1*x^5+19.0*x^1+25.0),4.7*x^4+4.6).
 4) **initFromFile**(String file) -  gets String path as the input, should read valid Strings functions in the file and Build from it a new Functions_GUI.
 
 
-
+![](![Uploading GUI_Draw_Graph_Of_Math_Function.jpg…]())
 
