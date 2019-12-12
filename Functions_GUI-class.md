@@ -1,37 +1,11 @@
-**g**raphical **u**ser **i**nterface (GUI) is a form of user interface that allows users to interact with electronic devices through graphical icons and audio indicator.
+1) **drawFunctions**(String json_file)  JSON file is the input, the function will read the information from it, 
+such as:  width, height, ,Range_x, Range_y and Resolution . 
+Defalut parameters for missing information items should be:
+  Width = 1000 , Height=600 , Resolution = 200 , Range_X = {-10,1} , Range_Y = {-5,15}
 
-for more information please click here [GUI - wikipedia](https://en.wikipedia.org/wiki/Graphical_user_interface)
+2) **drawFunctions**(int width, int height, Range rx, Range ry, int resolution)- The function will bulid a new JFrame with the input parameters and draw x&y axes and the squares panel than it will draw all the functions in the collection with a random generated color, it will also write into console the Color used and the function. 
 
-Our class represents a set of functions which can be seen in  2D graph using GUI window.
-**Functions:**
-	
-	  Init a new collection of functions from a file
-	  @param file - the file name
-	  @throws IOException if the file does not exists of unreadable (wrong format)
-	 
-	public void initFromFile(String file) throws IOException;
+3) **saveToFile**(String file) - with a given String path to a file, it will create or override a file given and write into the file each function in a separate line in the format of: f(x) = "some sort of a function"
 
-
- @param file - the file name
-  @throws IOException if the file is not writable
  
-	**public void saveToFile(String file) throws IOException;**
-
-  Draws all the functions in the collection in a GUI window using the
- given parameters for the GUI window and the range & resolution
- @param width - the width of the window - in pixels
- @param height - the height of the window - in pixels
- @param rx - the range of the horizontal axis
- @param ry - the range of the vertical axis
- @param resolution - the number of samples with in rx: the X_step = rx/resulution
- 
-	**public void drawFunctions(int width, int height, Range rx, Range ry, int resolution);**
-
- Draws all the functions in the collection in a GUI window using the given JSON file
- @param json_file - the file with all the parameters for the GUI window. 
- Note: if the file id not readable or in wrong format should use default values. 
- 
-	**public void drawFunctions(String json_file);**
-
-
-![](https://ibb.co/9VWHHRt)
+4) **initFromFile**(String file) - with a given String path to a file , it will read the file in the following format: each line will start reading the fucntion when it finds a f(x): f(x)= "some sort of a fucntion" or if f(x) is not present it will read the whole line therfor it should have a valid form of a function. The method initFromFile will read each line and add it to the collection of function. the function should be a valid form of a function.
