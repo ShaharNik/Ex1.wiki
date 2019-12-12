@@ -2,12 +2,12 @@
 
 * Complex function contains two functions - left, right and operator (one of the five below).
   The Complex function is complicated, because each function can be a ComplexFunction too.
-  ComplexFunctions allow as to create complicated functions the contains arithmetic operations between diffrent functions. 
+  ComplexFunctions allow as to create complicated functions that contains arithmetic operations between different functions. 
 
 *  You can find great explenation for composition here: [composition description](http://mathworld.wolfram.com/Composition.html)
 
  ## We have variety of functions we can apply on this Object:
-1) plus(function func)- The specific Complex function is the left function, refer func as the right function and sets of the Operation to be Plus.
+1) **plus**(function func)- The specific Complex function is the left function, refer func as the right function and sets of the Operation to be Plus.
 
 2) **mul**(function func) - The specific Complex function is the left function, refer func as the right function and sets of the Operation to be Mul.
 
@@ -23,6 +23,10 @@
 7) **toString()** - returns the String value that represent the specific ComplexFunction form.
 
 8) **equals**(Object other) - checks if the current Polynom is equal to the Other object and returns a boolean variable.
+2 Functions (f1 and f2), will be equals if:
+for every X between [-150,150]
+f1.f(x) == f2.f(x).
+Available deviation (Epsilon) = 0.00001.
 
 9) **f**(double x) - returns the value of Y ComplexFunction while x is the input.
 
