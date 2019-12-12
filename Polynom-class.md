@@ -38,14 +38,16 @@ For the exact definition of Polynom by wikipedia: https://en.wikipedia.org/wiki/
 
 
 ### valid and Invalid Polynom examples:
-**valid**
+
+**valid:**
 "7070-9+0-21" 
 "-x^21-4x^0"
 "32x^4+2.5x-5+23x+12x^4"
 "9x^3+32x+87x^1-511x+3x^5+3x+8x"
 
-**Invalid**
-"12x^3.1"
+**Invalid:**
+
+  "12x^3.1"
  "-b5+ 3x^1"
 "(8x^5)-4"
 "35x-4()"
