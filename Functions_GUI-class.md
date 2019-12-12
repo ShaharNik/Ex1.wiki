@@ -4,7 +4,7 @@ for more information please click here [GUI - wikipedia](https://en.wikipedia.or
 
 Our class represents a set of functions which can be seen in  2D graph using GUI window.
 
-                                       Functions_GUI functions:
+                                       ## Functions_GUI functions:
 
 1) **drawFunctions**(String json_file)  JSON file is the input, the function will read the information from it, 
 such as:  width, height, ,Range_x, Range_y and Resolution . 
