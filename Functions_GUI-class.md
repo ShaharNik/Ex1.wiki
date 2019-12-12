@@ -4,4 +4,4 @@ for more information here
 
 Our class represents a set of functions which can be seen in a 2D graph on a GUI window and can be saved (and load) to file.
 
-![](https://www.photobox.co.uk/my/photo/full?photo_id=502507384678)
+https://www.photobox.co.uk/my/photo?album_id=5776998783&photo_id=502507384678
