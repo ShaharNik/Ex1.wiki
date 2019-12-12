@@ -36,15 +36,18 @@
 
 2. ComplexFunction(String op,function left,function right) - gets String as input.
  The Operation can be just one of the following operations: "max" / "min" / "comp" / "plus"/ "mul" "div" / "none".
- if the operation is not NONE, both left and right should not be NULL, if its NONE, right can be NULL. left can never be 
- NULL.
+ left function can't be null, right function can be (for example when the operation is none).
 
-3. ComplexFunction(Operation op,function left,function right) - Receiving a ENUM Operation, function left and function right, if the operation is not NONE, both left and right should not be NULL, if its NONE, right can be NULL. left can never be NULL.
-
+3. ComplexFunction(Operation op,function left,function right) - gets Operation, function left and function right.
+the guidelines from the paragraph above also relevant here.
+ 
 4. ComplexFunction(String str)- When receiving a String it will try to create a ComplexFunction with the given String.
 
+ ##Good examples for complex functions:
 
-
+* plus(div(+1.0x +1.0,mul(mul(+1.0x +3.0,+1.0x -2.0),+1.0x -4.0)),2.0)
+* mul(div(x+1,x^3 - 3 x^2 -10x+24),2)
+* plus(x,x)
 
 @authors: Shahar Niknazar and Or Gamliel
 
