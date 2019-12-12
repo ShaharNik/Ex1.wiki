@@ -1,1 +1,0 @@
-![](file:///C:/%D7%90%D7%95%D7%A8/GUI_Draw_Graph_Of_Math_Function.jpg)
